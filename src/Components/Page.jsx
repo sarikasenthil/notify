@@ -38,14 +38,11 @@ const Page = () => {
       <Grid container spacing={4} alignItems="center" justifyContent="center" sx={{ p: 10 }}>
         
         <Grid item xs={12} md={10}>
-          <Typography variant="h2" fontWeight="bold" sx={{ mb: 3 }}>Make <br />
-            remote work
-          </Typography>
+          <Typography variant="h2" fontWeight="bold" sx={{ mb: 3 }}>Make <br />remote work</Typography>
           <Typography variant="body1" sx={{ mb: 4, color: 'gray' }}>
             Get your team in sync, no matter your location. <br />
             Streamline processes, create team rituals, and <br />
-            watch productivity soar.
-          </Typography>
+            watch productivity soar.</Typography>
           <Button
             variant="contained"
             size="large"
@@ -69,21 +66,18 @@ const Page = () => {
             sx={{
               width: '100%',
               maxWidth: 600,
-              borderRadius: '12px',
-            }}
-          />
+              borderRadius: '12px',}}/>
         </Grid>
       </Grid>
 
-     
       <Box sx={{ textAlign: 'center', py: 6 }}>
         <Stack
           direction="row"
           spacing={8}
           justifyContent="center"
           alignItems="center"
-          flexWrap="wrap"
-        >
+          flexWrap="wrap">
+            
           <Box component="img" src="pic1.png" alt="databiz" sx={{ height: 30 }} />
           <Box component="img" src="pic2.png" alt="audiophile" sx={{ height: 40 }} />
           <Box component="img" src="pic3.png" alt="meet" sx={{ height: 30 }} />
